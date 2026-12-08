@@ -1,0 +1,10 @@
+<?php
+    include_once('include/header.inc.php');
+    require_once('include/fonction.php');
+?>
+<DOCTYPE!>
+    <HTML>
+        <?php
+        var_dump($_POST);
+        ?>
+    </HTML>

@@ -1,0 +1,267 @@
+@font-face
+{
+	font-family: "Bebas Neue";
+	src:
+		local("Bebas Neue")
+		url("font/BebasNeue-Regular.ttf") format("truetype");
+	font-weight: normal;
+	font-style: normal;
+}
+
+*{
+    margin:0;
+}
+
+header {
+    display: flex;
+    align-items: left;
+    justify-content: space-between;
+	background-color: #222222fa;
+	color: #ffffff;
+	border-radius: 15px 0px;
+	padding:5px;
+	margin-bottom:20px;
+    position: relative;
+	min-height:150px;
+	max-height:auto;
+}
+
+li
+{
+	padding: 0px 10px;
+}
+
+.top-left
+{
+	justify-content: left;
+}
+
+.body1
+{ 
+	background-image:url(black_whoolbg.jpg);
+	background-repeat:no-repeat;
+	background-position: center center;
+	background-size: cover;
+	background-attachment: fixed;
+	display:flex;
+	flex-direction:column;
+	justify-content: space-between;
+	min-height:100vh;
+	-webkit-font-smoothing: antialiased;
+	margin: auto;
+}
+
+body
+{ 
+	background-image:url(star_bg.png);
+	background-repeat:repeat;
+	background-size: 15%;
+	display:flex;
+	flex-direction:column; 
+	justify-content: space-between;
+	-webkit-font-smoothing: antialiased;
+	margin: auto;
+}
+
+.blur
+{
+    position: center;
+    width: 100%;
+    height: 100%;
+    background-color: #1d1d1d;
+    backdrop-filter: blur(5px);
+    z-index:-1;
+}
+
+nav
+{
+	display: flex;
+	padding-top: 200%;
+	justify-content: column;
+	flex-direction: column-reverse;
+}
+
+h1
+{
+    justify-content: column;
+}
+#ul_content
+{
+	display: block;
+	grid-column-gap: 20px;
+	grid-row-gap: 40px;
+	margin-right: 400px;
+}
+#li_content1
+{
+	padding-left: 400px;
+}
+
+#li_content
+{
+	padding-left: 400px;
+	margin: 0;
+}
+#div_content
+{
+	margin: 0;
+    display: var(--button-align-display);
+}
+a{
+    text-decoration: none;
+}
+
+section{
+	background-color:#a31324;
+	background-image: url(star_bg2);
+	background-position:center;
+	background-repeat:repeat;
+	min-height:450px;
+	margin: auto 0px;
+	text-align: center;
+	display:flex;
+}
+
+article
+{
+    text-align:justify;
+	display: column;
+	justify-content: space-between;
+	margin: 150px;
+	margin-top: 0;
+    width: auto;
+}
+
+#art1{
+	justify-content:flex;
+	background-color: #fffffff8;
+    border-radius:10px;
+    padding:30px 40px;
+    text-align:center;
+	display: column;
+	justify-content: flex;
+	margin: auto;
+	margin-top: 10px;
+}
+
+footer{
+  	color: #ffffff;
+	display: flex;
+	padding-bottom:10%;
+	position: bottom;
+	text-align: center;
+	flex-direction:column; 
+	justify-content:center;
+	background-color: #ffe100;
+    margin-top: 20px;
+	min-height:100%;
+}
+
+nav ul{
+	display: flex;
+	list-style-type: none;
+}
+
+table {
+	border: medium solid #6495ed;
+	border-collapse: collapse;
+	margin-left: auto;
+	margin-right: auto;
+	font-size: 15px;
+	justify-content: flex-start;
+	font-family: sans-serif;
+}
+
+th {
+	border: thin solid #6495ed;
+	padding: 3px;
+	background-color: #D0E3FA;
+}
+
+div{
+	justify-content: center;
+	justify-items: center;
+	display:block;
+    unicode-bidi: isolate;
+}
+
+.div_about{
+	border-radius: 50px;
+	display: flex;
+	color: #650075;
+	background-color: #ffffff ;
+	text-align:justify;
+	padding: 10px 10px;
+	margin: 10px 10px;
+	justify-content: center;
+    unicode-bidi: isolate;
+}
+
+#wipbanner{
+	display: flex;
+	padding: 100px 20px;
+	background-image: url(blabla.jpg);
+	background-size: cover;
+	background-position: center center;
+	height: 100%;
+	min-height: 60px;
+	width: 100%;
+	max-width: 500px;
+}
+#div1
+{
+	max-width:500px;
+	overflow:hidden;
+}
+#div1 video
+{
+	background-color: #1d1d1d;
+	justify-content: center;
+	position:absolute;
+	height:1000px;
+	width: 98.9vw;
+	top: 0;
+	left: 0;
+	bottom: 10%;
+  	object-fit: absolute;
+	z-index:footer;
+}
+
+#div1 .content
+{
+	justify-content: center;
+	justify-items: center;
+  	margin: 50px auto;
+  	border-radius: 50px;
+	padding: 20px;
+  	background-color: #6a2e90d2;
+  	background-size: 30%;
+  	background-repeat: repeat;
+	width: 500px;
+	font-size:20px;
+	font-family:Bebas Neue;
+  	color: #ffffff;
+  	border: 5px solid white;
+	display:block;
+    unicode-bidi: isolate;
+	position: relative;
+	z-index:3; 
+}
+
+td {
+	border: thin solid #6495ed;
+	padding: 3px 10px;
+	text-align: center;
+	background-color: #ffffff;
+}
+caption {
+	font-family: sans-serif;
+}
+.background-clip
+{
+	position:absolute ;
+	right:0;
+	bottom:0;
+	z-index:-1;
+}
+
